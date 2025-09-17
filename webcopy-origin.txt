@@ -1,0 +1,48 @@
+Uri: https://fonts.googleapis.com/css?family=Poppins|Oxygen:400,700
+File Name: C:\Downloaded Web Sites\rover.link\css
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/oxygen/v16/2sDcZG1Wl4LcnbuCNWgzaGW8.ttf
+File Name: C:\Downloaded Web Sites\rover.link\s\oxygen\v16\2sDcZG1Wl4LcnbuCNWgzaGW8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/oxygen/v16/2sDfZG1Wl4LcnbuKjk0j.ttf
+File Name: C:\Downloaded Web Sites\rover.link\s\oxygen\v16\2sDfZG1Wl4LcnbuKjk0j.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfedw.ttf
+File Name: C:\Downloaded Web Sites\rover.link\s\poppins\v24\pxiEyp8kv8JHgFVrJJfedw.ttf
+Content Type: font/ttf
+
+Uri: https://rover.link/chunk-L6CJJEKI.js
+File Name: C:\Downloaded Web Sites\rover.link\chunk-L6CJJEKI.js
+Content Type: application/javascript
+
+Uri: https://rover.link/glyph-BPKPYTDI.svg
+File Name: C:\Downloaded Web Sites\rover.link\glyph-BPKPYTDI.svg
+Content Type: image/svg+xml
+
+Uri: https://rover.link/imaginary-menagerie-ZA3ZLRJS.svg
+File Name: C:\Downloaded Web Sites\rover.link\imaginary-menagerie-ZA3ZLRJS.svg
+Content Type: image/svg+xml
+
+Uri: https://rover.link/index-7RUEQ7MG.js
+File Name: C:\Downloaded Web Sites\rover.link\index-7RUEQ7MG.js
+Content Type: application/javascript
+
+Uri: https://rover.link/index-UHCJFJGP.css
+File Name: C:\Downloaded Web Sites\rover.link\index-UHCJFJGP.css
+Content Type: text/css
+
+Uri: https://rover.link/login/
+File Name: C:\Downloaded Web Sites\rover.link\login\index.htm
+Content Type: text/html
+
+Uri: https://rover.link/logo-white-NE2GPYXA.svg
+File Name: C:\Downloaded Web Sites\rover.link\logo-white-NE2GPYXA.svg
+Content Type: image/svg+xml
+
+Uri: https://static.cloudflareinsights.com/beacon.min.js
+File Name: C:\Downloaded Web Sites\rover.link\beacon.min.js
+Content Type: text/javascript
+
